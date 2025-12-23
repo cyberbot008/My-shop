@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroFix | Electrical & Electronic Service Center</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+        nav {
+            background: #111;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: #00c6ff;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #2c5364;
+        }
+        .about {
+            background: #f1f5f9;
+            border-radius: 10px;
+            padding: 30px;
+        }
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background: #2c5364;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        form button:hover {
+            background: #203a43;
+        }
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ElectroFix Service Center</h1>
+    <p>Reliable Electrical & Electronic Repair Services</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>
+        We provide professional electrical and electronic repair services for homes, offices,
+        and industries. Our experienced technicians ensure safe, fast, and affordable solutions.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Electrical Wiring</h3>
+            <p>Complete house and office wiring, fault detection, and safety inspections.</p>
+        </div>
+        <div class="card">
+            <h3>Appliance Repair</h3>
+            <p>Repair of fans, mixers, washing machines, refrigerators, and more.</p>
+        </div>
+        <div class="card">
+            <h3>Electronic Repairs</h3>
+            <p>TV, inverter, UPS, power supply, and circuit board repairs.</p>
+        </div>
+        <div class="card">
+            <h3>Installation Services</h3>
+            <p>AC installation, lighting systems, CCTV cameras, and solar panels.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+        <p>
+            ElectroFix Service Center has been serving customers with quality electrical and
+            electronic services for many years. Our mission is to provide safe, efficient,
+            and cost-effective solutions with complete customer satisfaction.
+        </p>
+        <ul>
+            <li>✔ Certified & Experienced Technicians</li>
+            <li>✔ Quick Service & Support</li>
+            <li>✔ Affordable Pricing</li>
+            <li>✔ Genuine Spare Parts</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+        <div>
+            <h3>Get in Touch</h3>
+            <p><strong>Address:</strong> Your Shop Address, City</p>
+            <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+            <p><strong>Email:</strong> service@electrofix.com</p>
+            <p><strong>Working Hours:</strong> Mon – Sat (9:00 AM – 7:00 PM)</p>
+        </div>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 ElectroFix Service Center</p>
+    <p>All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
